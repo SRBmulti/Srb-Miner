@@ -1,10 +1,12 @@
 # ⚡ SRBMiner-MULTI Custom Configuration & Setup Guide
 
+Download latest version from Releases
+
+ https://github.com/SRBmulti/Srb-Miner/releases
+
 ![SRBMiner-MULTI Cover](https://repository-images.githubusercontent.com/207241702/27f92d80-e6c8-11e9-9081-158ee113177d)
 
-![Hardware Support](https://img.shields.io/badge/Hardware-AMD%20%7C%20NVIDIA%20%7C%20Intel%20%7C%20CPU-blue)
-![Mining Modes](https://img.shields.io/badge/Mining-Multi--Algo%20%26%20Dual--Mine-brightgreen)
-![OS Compatibility](https://img.shields.io/badge/OS-Windows%20%7C%20Linux-orange)
+
 
 
 
@@ -14,13 +16,6 @@ A high-performance configuration and startup repository for **SRBMiner-MULTI** �
 
 ---
 
-## 🚀 Quick Start
-
-1. Download the latest official release from the [SRBMiner-Multi GitHub Repository](https://github.com/doktor83/SRBMiner-Multi) or the [Official Website](https://www.srbminer.com/download.html).
-2. Extract the archive into your preferred directory.
-3. Place your custom configuration files inside the `configs/` folder and startup scripts inside `scripts/`.
-
----
 
 ## 📊 Supported Hardware & Fee Overview
 
